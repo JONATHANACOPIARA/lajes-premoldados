@@ -1,0 +1,1 @@
+Coloque nesta pasta as fotos reais da empresa. Formatos aceitos: PNG, JPG, JPEG e WebP. Use exatamente os nomes listados em ../../CATALOGO-PRODUTOS.md. Os caminhos das oito fotos informadas já estão configurados em ../../app.js. Não coloque imagens geradas por IA. Produtos sem foto continuam com ilustração de reserva.
